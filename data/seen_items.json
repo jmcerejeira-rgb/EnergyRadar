@@ -1,376 +1,4 @@
 {
-  "bd77a0991df8d21e6bcce708d5b5b4a1de76da880ba91aaf6a028acb2764663a": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Engie starts up 251MW BESS projects in Chile, Grenergy sells fourth phase of Atacama solar-plus-storage complex",
-    "url": "https://www.energy-storage.news/engie-starts-up-251mw-bess-projects-in-chile-grenergy-sells-fourth-phase-of-atacama-solar-plus-storage-complex/",
-    "editorial_key": "44bc074d2fc9622e0b8038d5da56c7fc74186d3d5f1074f88534acd4895bd4c4"
-  },
-  "26ca6b489bab3e124202ef2c50e69e8ee2f000e9dd61c31147f19f57641a19db": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "France updates list of certified low-carbon photovoltaic modules",
-    "url": "https://www.pv-magazine.com/2026/09/04/france-updates-list-of-certified-low-carbon-photovoltaic-modules/",
-    "editorial_key": "61cf70e0f617698b2ef20e2d27e8a7eea48eed13d2cf0a38ee29c57d5659db04"
-  },
-  "7156dd7918b608c3e348d3ee39cc1aec7d11c34fdca5713b2a6924bd173b2761": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Vertical rooftop PV arrives in Ireland",
-    "url": "https://www.pv-magazine.com/2026/09/04/vertical-rooftop-pv-arrives-in-ireland/",
-    "editorial_key": "864ef408f15fa22043e1404b8db13b9824bcec8f47f1ca2e6f27fa31dc85ad93"
-  },
-  "82f084ef7da999d58124dd955b0bffc40471069728742d460056fa18a59f14db": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Australia continues heavy investment in solar research",
-    "url": "https://www.pv-magazine.com/2026/09/04/unsw-researchers-secure-64-8-million-in-funding-for-12-separate-solar-projects/",
-    "editorial_key": "b330555b2bd52d16d95f5e59210220f0d8d2fd94f98f8a636171dd2adf80a9fe"
-  },
-  "848068789a4f8e1438d028f799b37c8b8dcf3449c91e01664907c21e43072f02": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Chinese PV Industry Brief: Inverter manufacturers post mixed H1 results as storage gains ground",
-    "url": "https://www.pv-magazine.com/2026/09/04/chinese-pv-industry-brief-inverter-manufacturers-post-mixed-h1-results-as-storage-gains-ground/",
-    "editorial_key": "08660674827ef9c53dcdd92434b058227e1b4d3ef212d44dd7d27574f7c4173b"
-  },
-  "352ff4ca4149ef366f1cde647d8f762810eb31ec307afb1466d0ba88b4e1d20b": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Multi-source heat pump test bench explores coupling with solar, thermal storage",
-    "url": "https://www.pv-magazine.com/2026/09/04/multi-source-heat-pump-test-bench-explores-coupling-with-solar-thermal-storage/",
-    "editorial_key": "112abfd9e51b405c10c14e092d114fc5a9e46f56c02886be6c559e552f09fe67"
-  },
-  "ccb313acd9912d51ee5a7eeae6417173da0ae96cbaa55f033ab75bedbb7eff3b": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Study reveals high-altitude limitations in solar irradiance models",
-    "url": "https://www.pv-magazine.com/2026/09/04/study-reveals-high-altitude-limitations-in-solar-irradiance-models/",
-    "editorial_key": "41516c276ad6fac64d20f5249973ec74b34b5b63734dec4124f50eaec4d56fc8"
-  },
-  "e53027fd8deb01065292353f72450fa49096ccff92cc47afaa280dfb6ca72116": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Delayed inverter startup can reduce a solar plant’s annual energy yield by 1.88%.",
-    "url": "https://www.pv-magazine.com/2026/09/04/delayed-inverter-startup-can-reduce-a-solar-plants-annual-energy-yield-by-1-88/",
-    "editorial_key": "c079b5ee5582eca74c09f671cf4fc0bc41c5e0600a408ad4926906f5678162b1"
-  },
-  "5cbb24e4919f136a8e771cbefb953c8ab2481ef7ea71541d08c7f2e9b0f4bd29": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Alight switches on 101 MW solar project in Finland",
-    "url": "https://www.pv-magazine.com/2026/09/04/alight-switches-on-101-mw-solar-project-in-finland/",
-    "editorial_key": "6d87c81bcf67ca4ff599fb176dd63481edd64a06681e4df54e420fa06fc28b8e"
-  },
-  "a5baf44d8df48691f8cac96db9de519feaac135ab5e97460237d1425cc6465f2": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Under the hood: Inside Tesla’s Megapack 3 as Texas production begins",
-    "url": "https://www.energy-storage.news/under-the-hood-inside-teslas-megapack-3-as-texas-production-begins/",
-    "editorial_key": "df40a7c4a98dbae8abdf62602ad7b8e2dbea3b1a54a00c879f8efb9b5d198857"
-  },
-  "6b2e825ef195fbb5b982af4dcc9a4ffeca4f734f2fbc053d31d3eea4abc0e24d": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Goldman Sachs Alternatives, Cleanhill Partners sell PCS manufacturer EPC Power for US$4.4 billion",
-    "url": "https://www.energy-storage.news/goldman-sachs-alternatives-cleanhill-partners-sell-pcs-manufacturer-epc-power-for-us4-4-billion/",
-    "editorial_key": "e49d9ac090827f3b79c186b2c2bf136057c1e30ab85542cf44112a65cd4f145b"
-  },
-  "f38845e7b446d40f73444174c0177964351fc500ac450d10a1a09f26e468a783": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Energy Vault secures full land ownership for 1GWh Stoney Creek BESS in Australia",
-    "url": "https://www.energy-storage.news/energy-vault-secures-full-land-ownership-for-1gwh-stoney-creek-bess-in-australia/",
-    "editorial_key": "1c32639cf93ba0b2742e57bc4154925d5081212ea5ff14da6cfb5a6915fb4a6b"
-  },
-  "3257d8fe58487b94227e1bca61c86ed0c68d0cc0efde1372c7d47875079e2be0": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "China’s half-year energy storage deployments post first-ever decline to 22GW/59GWh, while overseas orders surge 83%",
-    "url": "https://www.energy-storage.news/chinas-half-year-energy-storage-deployments-post-first-ever-decline-to-22gw-59gwh-while-overseas-orders-surge-83/",
-    "editorial_key": "f6e4057e01fea9636525560e6dcf339eacf75990b9426e7cc28fc56b66517b2f"
-  },
-  "75a15cc29e74c4f2cba23c420a010cf21257179a689448c4605e41e450c77ce0": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Inertia in Germany is ‘first bankable long-term revenue stream,’ could boost battery storage IRR by 1-2pp",
-    "url": "https://www.energy-storage.news/inertia-in-germany-is-first-bankable-long-term-revenue-stream-could-boost-battery-storage-irr-by-1-2pp/",
-    "editorial_key": "acf08100fc075896febe4dbdb8d760da1b3107cfba89f6e94efdeee5c89e2917"
-  },
-  "e7f36082d5994eeea824f4dbe57a4e1447bf887fd46bbf9bbad81f49f32c1ab7": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Bulgaria now ‘the most battery-intensive energy market in the world’",
-    "url": "https://www.energy-storage.news/bulgaria-now-the-most-battery-intensive-energy-market-in-the-world/",
-    "editorial_key": "61b800e022975f258f3f8ab312a8541bde9f79a5ab3d35c0e80dc8dc108b0af6"
-  },
-  "b887493382af99a026b5e575466a784e7f969d0213b9d2a7506b1b511bdcfe57": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Google partners with MN8 Energy and Eos on West Virginia solar-plus-LDES project",
-    "url": "https://www.energy-storage.news/google-partners-with-mn8-energy-and-eos-on-west-virginia-solar-plus-ldes-project/",
-    "editorial_key": "d11d4fe60453fb606adea671936686709a1cee0b8a6783160113c5a5172221fb"
-  },
-  "76e270b4420b7d045b3bf7bd274f03ffa0196648eb4fac2c059e4267d4e3492d": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "El Gobierno ruso afirma que China le comprará más del 60% del gas que exporta para 2030",
-    "url": "https://elperiodicodelaenergia.com/el-gobierno-ruso-afirma-que-china-le-comprara-mas-del-60-del-gas-que-exporta-para-2030/",
-    "editorial_key": "7160b6b6278089bab1579b8cff1c056f98cc338e41fe7cfe0249ca49e8597d3a"
-  },
-  "a8deeebf08008d1282ea9c07d63714b74b28e5c210551380fd367d898e80c2d1": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "El presidente de Bolivia ve “necesaria” una intervención en las entidades de hidrocarburos",
-    "url": "https://elperiodicodelaenergia.com/el-presidente-de-bolivia-ve-necesaria-una-intervencion-en-las-entidades-de-hidrocarburos/",
-    "editorial_key": "11a68f5f81f40eddafc9defd20038ab35e4cbee85a1764d079c3d7ac8540b9e6"
-  },
-  "bfbd4e82ebb6acab3511c2e28ebe0f23405c5bf43d9a4f9a974fe83faf2ad326": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Bessent vincula los ataques de Ucrania a la presión alcista sobre el petróleo",
-    "url": "https://elperiodicodelaenergia.com/bessent-vincula-los-ataques-de-ucrania-a-la-presion-alcista-sobre-el-petroleo/",
-    "editorial_key": "109e089ca50c7d89e2310f8e4ee21fd867e1baf42f53324c00e85d83960e5879"
-  },
-  "7ff2a56b63fcec0d8f59282a90072911b9f5e0b34c6e93e93339151eae5adfc1": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "El mercado mundial de O&M solar alcanza los 348 GW en un contexto de mayor concentración y descenso de costes",
-    "url": "https://elperiodicodelaenergia.com/el-mercado-mundial-de-o-m-solar-alcanza-los-348-gw-en-un-contexto-de-mayor-concentracion-y-descenso-de-costes/",
-    "editorial_key": "4c7b47733ee72e6b72f734d580c8e7aabc51699dbd037be2f9a3256a08868b85"
-  },
-  "be5f1ca02880816d7bd04abf25c9e4eaca9a2991f2377803ead053fc9925149e": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "La CNMC estrecha el cerco sobre las gasolineras y prepara un sistema permanente para vigilar sus márgenes",
-    "url": "https://elperiodicodelaenergia.com/la-cnmc-estrecha-el-cerco-sobre-las-gasolineras-y-prepara-un-sistema-permanente-para-vigilar-sus-margenes/",
-    "editorial_key": "f33c4ab411d2645487d954597caea3198ff1cea5e35ecee9aff5660928a9d610"
-  },
-  "1480a86b6b5cd4fc805f9ff77610b90034e1ccf805458f4b636096dc06224958": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Geely supera las 270.000 unidades a nivel mundial en agosto, un 8% más, y triplica sus exportaciones",
-    "url": "https://elperiodicodelaenergia.com/geely-supera-las-270-000-unidades-a-nivel-mundial-en-agosto-un-8-mas-y-triplica-sus-exportaciones/",
-    "editorial_key": "e73842fe60041d7216df52f625d5a9591c73199e5ce64b7c4a2dc77d91cac467"
-  },
-  "a3eaf57fd5e271076e0b724f63193b3b4aa936f9cf14a0ae00ab87a1f5ebdea7": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Pacifico pledges $1bn for Korean offshore wind",
-    "url": "https://www.renews.biz/offshore-wind/pacifico-pledges-1bn-for-korean-offshore-wind/",
-    "editorial_key": "dcf6e40f90ba0fe729205540958a02bdb8586a550c5330c93bd40637856b6a62"
-  },
-  "0290b1e9c8c4066448e55641d6630bd921d817b1a24a1a673889f7a14eda59c5": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Seoul outlines 25GW offshore wind blueprint",
-    "url": "https://www.renews.biz/offshore-wind/korea-outlines-25gw-offshore-wind-blueprint/",
-    "editorial_key": "12474d6bccdea6dfa4569cf3103d3c9778bcc08b20decb087c1aaec4e36d064e"
-  },
-  "76efdc2ad5448e58f1408ee2cc39c15439aa133c74b4aa0ece322fe10c42bd50": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Windward Offshore takes delivery of CSOV",
-    "url": "https://www.renews.biz/offshore-wind/windward-offshore-takes-delivery-of-csov/",
-    "editorial_key": "073e7645ef20327390604d1076ea86d860b5e4e2e37eebf92430a7fd87e51dc8"
-  },
-  "550c4fb12bb04f42b47ea387722ed64e8d559bcd269d82c2ef16f751c339955d": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Enercon upgrades E-175 EP5 E2 performance",
-    "url": "https://www.renews.biz/onshore-wind/enercon-upgrades-e-175-ep5-e2-performance/",
-    "editorial_key": "1b5e261651ed13fdd846f421304bb79f013c0fc13fe5a6253217413482f79e16"
-  },
-  "34b91f0d96998ed5c34f809d08f1779219057bdf971309c1e72f82957192c96a": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Vestas lands 58MW German turbine order",
-    "url": "https://www.renews.biz/onshore-wind/vestas-lands-58mw-german-turbine-order/",
-    "editorial_key": "9730ece090b61125977900a70e4b5187371fc7ca3c9e418fabd2f2fa48c35793"
-  },
-  "b0b432771753a95e76add8df687c4344b28ba460b0200feb12bf30bf67fc35df": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "ABS and JB sign Brazil floating wind support partnership",
-    "url": "https://www.renews.biz/offshore-wind/abs-and-jb-sign-brazil-floating-wind-support-partnership/",
-    "editorial_key": "b8f64823d98f7e51b30aa2af38691141a04911d3aa8bf0eabe7a18b5102aec87"
-  },
-  "febba979e8ad3630c26f7828225b0d566bd99090de1d37d3295665a4c8f22843": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Eurowind completes EnBW Swedish acquisition",
-    "url": "https://www.renews.biz/onshore-wind/eurowind-completes-enbw-swedish-acquisition/",
-    "editorial_key": "821b542f913c4c12cb391a955aa6108af43c2f9070dfeea92e2394b6f6745040"
-  },
-  "a1e780aa33701c23db881e2ea22a9996beee1e40b764ed3186abf1316c5ae8c3": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "ORLEN forms Baltic energy alliance",
-    "url": "https://www.renews.biz/offshore-wind/orlen-forms-baltic-energy-alliance/",
-    "editorial_key": "f5dbb81ff8847b507cf5f2dc73d21d467ca584881a940b3eae3f11041f328458"
-  },
-  "2bac98b1b7442ca290613fba00a912e452359babac7e16a93f416337b2d25d82": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "GE Vernova confirms 96MW Scottish supply deal",
-    "url": "https://www.renews.biz/onshore-wind/ge-vernova-confirms-96mw-scottish-supply-deal/",
-    "editorial_key": "0449eb2c61664e3ed6a83ff51c8366287bce07686890047fe35faa0b11c7f98c"
-  },
-  "4754ab90aa87ed6c8787ce31b824e33c184ec2faafeb5d8fdda44804346a3847": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Telefónica sells former Madrid HQ for €200m",
-    "url": "https://www.datacenterdynamics.com/en/news/telefonica-sells-its-historic-headquarters-on-gran-via-for-200-million-euros/",
-    "editorial_key": "e0a223c1cffb9fb77b6c795ac694e34452e9c85b0eb9c0ec882a62c6f1bd4deb"
-  },
-  "723e4c7260c95bd421edf43924d762077b0dea7c067c9c2e3e6ce92df0da8322": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Data center proposal approved by local council in suburb of Frankfurt, Germany",
-    "url": "https://www.datacenterdynamics.com/en/news/data-center-proposal-approved-by-local-council-in-suburb-of-frankfurt-germany/",
-    "editorial_key": "ff96c0b40670d7e72d74debcecd174f6828a100df9511fb32df0f6f766d656dc"
-  },
-  "66106a0f91bf6e3db9f50d8d41b6d0e9c0666786ec368173bdcf4618e8f9ccfa": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Bitdeer buys 200 acres in Milam County, Texas, to expand AI and HPC data center",
-    "url": "https://www.datacenterdynamics.com/en/news/bitdeer-buys-200-acres-in-milam-county-texas-to-expand-ai-and-hpc-data-center/",
-    "editorial_key": "84b4e3eaba5ecf669193a01ff4d1c3888d2b5f12c94cc74bf80f41a1bcc63551"
-  },
-  "83a9644dde09dd99e94a5a7158cee962bf29626f00dd67a0ec5d202a4583c41b": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "DCD Talks: How data center batteries are driving new market value with Carlos Pérez Linkenheil, AFRY",
-    "url": "https://www.datacenterdynamics.com/en/videos/dcd-talks-how-data-center-batteries-are-driving-new-market-value-with-carlos-p%C3%A9rez-linkenheil-afry/",
-    "editorial_key": "52d70b4102e9af67bda8ba10039109367dcf9c501b2e4c89423de521b57c39a8"
-  },
-  "2d6faf5b18c2fa24072e62df856a9e46be5cb8a9bb12640c0b0aa5ea3d8c9867": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Sponsored: Selecting the right partner for your data center changes everything",
-    "url": "https://www.datacenterdynamics.com/en/marketwatch/selecting-the-right-partner-for-your-data-center-changes-everything/",
-    "editorial_key": "c9ec8a0f815ac2e530669070f1095b44992f48b431132527b99b6571ed9375ba"
-  },
-  "5f6b99cbfc27ccfbc806662243788293fb6a5c12387c36b82548230a67349892": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "GoPro to enter AI data center market via merger with optical photonics company",
-    "url": "https://www.datacenterdynamics.com/en/news/gopro-to-enter-ai-data-center-market-via-merger-with-optical-photonics-company/",
-    "editorial_key": "bb8b59957960d9425b369a421becec7a73ba760f1ee126da01bc078cc7647306"
-  },
-  "bbb8ba9d22105f87e09edc015bdb48be541ba925f8036cb436481264b063321f": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "California lawmakers pass data center ratepayer protection bills, send to governor for approval",
-    "url": "https://www.datacenterdynamics.com/en/news/california-lawmakers-pass-data-center-ratepayer-protection-bills-send-to-governor-for-approval/",
-    "editorial_key": "fb793f13aecef62e021347b228a3a3c89a549e8541a1807cd17820b9bccb0969"
-  },
-  "e40503f5ce8d306cc0155519e8c1b28a6ff972b2f3dda88420d245327eb8509d": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Hyperscale Data ends cryptomining operations at Michigan data center",
-    "url": "https://www.datacenterdynamics.com/en/news/hyperscale-data-ends-cryptomining-operations-at-michigan-data-center/",
-    "editorial_key": "8d9f26322fb703265860137bf48f22932affcc1271748db5fb0ebd0ca9e7515f"
-  },
-  "852d6f42916b8e3bbd3da7b4dbc78f6743af38e1d06e7bab71fd3c2ee539122a": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Firmus proposes third data center project in Tasmania",
-    "url": "https://www.datacenterdynamics.com/en/news/firmus-proposes-third-data-center-project-in-tasmania/",
-    "editorial_key": "c13e227896aeac05a3e7311250245056192cd23fc7e6d8be8e8413b7143a3e3b"
-  },
-  "b3138d54f5c602e91f9b1952a6c35e26151810a338a7a3026957bb197984a965": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "DataVita files for third data center at campus in North Lanarkshire, Scotland",
-    "url": "https://www.datacenterdynamics.com/en/news/datavita-files-for-third-data-center-at-campus-in-north-lanarkshire-scotland/",
-    "editorial_key": "da1d2893900d48dce22ad8cfccb73dc1c9c9a2a752e78eee8a027a6aa0938bd2"
-  },
-  "34610f08528ec7d4da94cc1454054ccfd5f8c0074a092e1ce28e4191a291453e": {
-    "seen_at": "2026-09-04T10:38:24.940810+00:00",
-    "title": "Tersis Technologies partners with Flux Core to pair waste-to-energy generation with decentralized data centers",
-    "url": "https://www.datacenterdynamics.com/en/news/tersis-technologies-partners-with-flux-core-to-pair-waste-to-energy-generation-with-decentralized-data-centers/",
-    "editorial_key": "7014cc4e92ebb875fb1033131ca82201a16d377a6574026fd2de8cc8f8687b11"
-  },
-  "ba6982ae454c0baa821ae8d7cbd665d714fe1584369b15faba26e36a59b7afa2": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Badajoz instala más de una veintena de comunidades solares a través de Iberdrola",
-    "url": "https://elperiodicodelaenergia.com/badajoz-instala-mas-de-una-veintena-de-comunidades-solares-a-traves-de-iberdrola/",
-    "editorial_key": "b9365d5df7df5afc0cb4eaecdb1186ff84588d9f3e61ddfd19e0de6b88192c0e"
-  },
-  "857b0ea2b54b083c87d5c3d03d0a9356711e5ce1774137e4a63bb9d46a67cae2": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Ireland’s leap of faith to power data centers",
-    "url": "https://www.pv-magazine.com/2026/09/05/irelands-leap-of-faith-to-power-data-centers/",
-    "editorial_key": "2d20baf0dbbb80760ce7981981203d9dd5702e9e215606ae512717c01fed4930"
-  },
-  "93b0567129aecb895028b088d7d797a6c9dc789aff93eddf50e4100a80debd31": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "South Korea to double 2027 budget for farm solar, agrivoltaics",
-    "url": "https://www.pv-magazine.com/2026/09/04/south-korea-to-double-2027-budget-for-farm-solar-agrivoltaics/",
-    "editorial_key": "1894cddf15604eb25832ffb97a5e7ee2b81b54d2ec353d699b0b4a3c3e85af0d"
-  },
-  "6ed58364418f4983bfe00bfa7fe2fa0d8fd43ad9fb6729e14aa4328bd6d824bc": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Solar’s infrastructure obstacle",
-    "url": "https://www.pv-magazine.com/2026/09/04/solars-infrastructure-obstacle-2/",
-    "editorial_key": "31c62b6b4439f572c55c87db3260a68b4662f4e7bf258d796a69badf8932361e"
-  },
-  "ca9e38f0712bcea44b6e079aa72b9859adf8aeda9039038c71365d0615f08e64": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Why agrivoltaics have yet to take off in Switzerland",
-    "url": "https://www.pv-magazine.com/2026/09/04/why-agrivoltaics-have-yet-to-take-off-in-switzerland/",
-    "editorial_key": "eb350f01c8e6a35879931fe8c2a44818f2a8a15daa041cef624e53fc7e8226d5"
-  },
-  "ef3dfdc30c00c48ab4435eb0c4ff4ccf02804093848b6c8ce206e818b8e91ff9": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "TÜV Rheinland validates 4 kWh generation in Aptera’s solar electric vehicle",
-    "url": "https://www.pv-magazine.com/2026/09/04/tuv-rheinland-validates-4-kwh-generation-in-apteras-solar-electric-vehicle/",
-    "editorial_key": "ba249e8f67f6763ee9d3e24ae30f3fbfa1f044e5f5096b9d7a724cb6bab14b46"
-  },
-  "3f789b960bded5e9b8759b847c633abf8804d311e37a61b072d5bb8a8282631b": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "A circular future for renewables",
-    "url": "https://www.pv-magazine.com/2026/09/04/a-circular-future-for-renewables/",
-    "editorial_key": "b01a944cb621cf9554b2b22494312733fc981a1dc18bf1b8f3445cbabfbe50f2"
-  },
-  "f6dfb772c11e69e6d7f4872e0412cdccb62a2dc4f119818cd94e202a8a8a2b76": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "‘Do not wait until you feel completely ready’",
-    "url": "https://www.pv-magazine.com/2026/09/04/do-not-wait-until-you-feel-completely-ready/",
-    "editorial_key": "835abce2286425a772d9ac7f1c21a21dbb522280eb8c90550a28a47a9579ad00"
-  },
-  "386881b83ae2501e8f81da5b766c9a63d9624133e6b6878e90e91dc4b3867143": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Equinor’s East Point Energy begins operations at 200MWh Texas BESS",
-    "url": "https://www.energy-storage.news/equinors-east-point-energy-begins-operations-at-200mwh-texas-bess/",
-    "editorial_key": "26e4dd5f8ff891eaaef081927ea996caf15bd2a449938becc20c09d2cb36db1f"
-  },
-  "93c6a86c4737721aa336a74a68a5c91454cfd3a59a66cd3333c4095d7e3d4e38": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "BLUETTI Launches New Energy Solutions for Work, Home and Life on the Move at IFA 2026",
-    "url": "https://www.energy-storage.news/bluetti-launches-new-energy-solutions-for-work-home-and-life-on-the-move-at-ifa-2026/",
-    "editorial_key": "b1b86da9a2c4f08e07de365e03fe9ced13b68bacf7ef3e0482b21b16dd218759"
-  },
-  "7c6c6e62846f3163d71f39e0b7ac8681a5c7d3d02390f295a989ac9c5f43e8dc": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "BESS Industry Buzz: German grid attack, revenue cannibilisation, CATL’s price cut, sodium-ion’s ramp-up and more",
-    "url": "https://www.energy-storage.news/bess-industry-buzz-german-grid-attack-revenue-cannibilisation-catls-price-cut-sodium-ions-ramp-up-and-more/",
-    "editorial_key": "d24aa19886f8323d18371ba21b3991910c875a8cdaa57914b71579ada632e590"
-  },
-  "e92af858ca9d4775ef9ad73a7233147a838ca9109beaec5fd91e6db7b21d76b7": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "1414 Degrees se hace con el control total del complejo energético Aurora",
-    "url": "https://elperiodicodelaenergia.com/1414-degrees-se-hace-con-el-control-total-del-complejo-energetico-aurora/",
-    "editorial_key": "d0cf915238e98755652ad736d8b56f1c41d2db0d0a1c53993415019cf9aa3e1e"
-  },
-  "8660ac84cd7744ba4a78763b4050bc03055b6e41e43e713354d00c5ed37b8fc7": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "AEMO y Transgrid dan luz verde a la conexión a la red del centro de almacenamiento energético Silver City de Hydrostor",
-    "url": "https://elperiodicodelaenergia.com/aemo-y-transgrid-dan-luz-verde-a-la-conexion-a-la-red-del-centro-de-almacenamiento-energetico-silver-city-de-hydrostor/",
-    "editorial_key": "598e8c72c342656854312bda0804f42778a0bee1071087d12740516a3b46adf9"
-  },
-  "28aa936138571c06db4510b15d416da1470c867e46db411d00d9774ac703d24c": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Perú prevé instalar 5.000 MW de generación eléctrica hasta 2036 mediante 33 proyectos de 5.593 millones",
-    "url": "https://elperiodicodelaenergia.com/peru-preve-instalar-5-000-mw-de-generacion-electrica-hasta-2036-mediante-33-proyectos-de-5-593-millones/",
-    "editorial_key": "722155fae5c2a1b8da4c6545ac89d84867eb061be226cd4ed96486a0a4b5f944"
-  },
-  "224d433b652415fe414ad780f7aa5284c9896b5e5b272a9355ea07f59ae7b599": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "MTerra Solar phase 1 starts operations",
-    "url": "https://www.renews.biz/solar/mterra-solar-phase-1-starts-operations/",
-    "editorial_key": "c96f0236eedac2c57133625ddeab1202a394b4cd9bdb3e906efc669fa5c666c5"
-  },
-  "0de08cc8206105b84ff628469b14cbe7cc57f656f8b70c32e896ea79d03dd9c4": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "T5 spins out construction arm, sells operations biz to Salute",
-    "url": "https://www.datacenterdynamics.com/en/news/t5-spins-out-construction-arm-sells-operations-biz-to-salute/",
-    "editorial_key": "b43a445726510820a7fa1ea975b3999f5bd3a1d0806f65e0ccdd9b9453776a39"
-  },
-  "354a6995f015d4ad979e5b81dbb67b71a8d0fea1a44bdd0564f899d558089370": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Flex acquires data center power conversion manufacturer EPC Power in $4.4bn deal",
-    "url": "https://www.datacenterdynamics.com/en/news/flex-acquires-data-center-power-conversion-manufacturer-epc-power-in-44bn-deal/",
-    "editorial_key": "d858ffb84a71c244a8d576e97409d9a49ee4e846504ff88a8da57d10ce6c1ffa"
-  },
-  "e8cfd13e9890e07578e34e009b87baaa6efd55f783e77c7ab32b4b7866b1be6e": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Meta's $1.2bn data center in Kuna, Idaho, goes live",
-    "url": "https://www.datacenterdynamics.com/en/news/metas-12bn-data-center-in-kuna-idaho-goes-live/",
-    "editorial_key": "425a2f9a4c750999538f988f505320064f089c08466f2426403cd002fbaa0dc3"
-  },
-  "a0d3e47c45a758257834ef56c41d86a42855dcace0be10dc7a739628bb5bb977": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Sponsored: Faster asset audits and interventions",
-    "url": "https://www.datacenterdynamics.com/en/opinions/faster-asset-audits-and-interventions/",
-    "editorial_key": "a2a81160186860fbfbb40ea2f2b6dc227b705e6df269f4aef3edf4e631b6616a"
-  },
-  "36905643079040181e6cffdc4c8ab4c089f4c860eda94b8adb7a4ff4bcbc0181": {
-    "seen_at": "2026-09-05T09:59:16.861228+00:00",
-    "title": "Evolution DC signs pre-lease for first phase of Bangkok data center to unnamed hyperscaler",
-    "url": "https://www.datacenterdynamics.com/en/news/evolution-dc-signs-pre-lease-for-first-phase-of-bangkok-data-center-to-unnamed-hyperscaler/",
-    "editorial_key": "d3b67c782702680ae5fc4a30085b159b6d1b6d382a7c200ec622c6a7be747e12"
-  },
   "88fe348d4cf986de79dda1bfb8f2c0a049402b7795e7678db271bafde2388302": {
     "seen_at": "2026-09-06T10:17:56.803523+00:00",
     "title": "The electrical power problem that will decide the AI race",
@@ -17050,5 +16678,317 @@
     "title": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
     "url": "https://www.datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
     "editorial_key": "dc7a473ef9f581820c26e18e066330ecc1e086eb52de4e43c37e4bcfb0e23c37"
+  },
+  "0a4bc1b48eaa8930faad70bbb3e1133915cc4aed27e2deb603fe132a469b0444": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "South Korea to fund grid storage and solar in 2027 climate budget",
+    "url": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/",
+    "editorial_key": "e3eb3060fbf834e6f096007030ad4e69a8d6a7f245c9283980b97f6e123129e3"
+  },
+  "40b7e0c72a1e6c33e3d59bf200799590c7a707dff6ec772207e6b9bd96d03ff4": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+    "url": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
+    "editorial_key": "0d15c16175b0295aed4add8856112d50c4a29e5ddd1cb352ec4c997e049ad318"
+  },
+  "9d2567eeacf130866d3a1b3848120eac0e46432704cf29ae1024c21618ac10b7": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement",
+    "url": "https://www.pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement/",
+    "editorial_key": "72c1b15ba50ac2054c82e2a2aecbdcef3ccf0b4163ee38dda8f87b4d3074cdaf"
+  },
+  "af33279974e2195f09561abd4caaf0e44ce891fbdfea1382e9c4c9513fc32b44": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "The Hydrogen Stream: HydrogenPro files for bankruptcy",
+    "url": "https://www.pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
+    "editorial_key": "ee542dc108e67375434478ad2dd94be43221a728e6ab5ecdfadc137342e6b002"
+  },
+  "a402b70f5d17a23bfd727c40e5b95cf221dea3c5f3bd5e9998f4816d1a404dd5": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "TotalEnergies closes purchase of Shell’s Dutch solar and wind parks",
+    "url": "https://www.pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar-and-wind-parks/",
+    "editorial_key": "7fe8466c47669af18d0d10cad170cc002b7f541daebe45a3064fde8e424fdfc9"
+  },
+  "87eff8b6e9578a994126de4531c2f8d10ef7bae5dd663872c017a7ded77f0000": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "JinkoSolar files patent suit against Tongwei, JA Solar takes legal action against Longi in Europe",
+    "url": "https://www.pv-magazine.com/2026/12/04/jinkosolar-files-patent-suit-against-tongwei-ja-solar-takes-legal-action-against-longi-in-europe/",
+    "editorial_key": "aec09586782b12ff8744c1c1389ede175c46c047e1612dbda39aea7aa98374ac"
+  },
+  "afca5d884bf0fabd15f97b496d087dac35ddadd40bbb3dc37b642ebd101637ca": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Denmark increases solar subsidies for multi-storey residential buildings",
+    "url": "https://www.pv-magazine.com/2026/12/04/denmark-increases-solar-subsidies-for-multi-storey-residential-buildings/",
+    "editorial_key": "ceed1f9408588ec1fe603885673e20482e034ce43d31c35ac34ea43626637dcf"
+  },
+  "f628c1bc73d8a5a7056664deca410c67ae8a5ae94a7b32a10ac69f85d51139e4": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Distributed solar gains traction in Bangladesh amid attractive incentives",
+    "url": "https://www.pv-magazine.com/2026/12/04/distributed-solar-gains-traction-in-bangladesh-amid-attractive-incentives/",
+    "editorial_key": "eef849013481d480ea54d7414d36961f9600693406335c310ee8f1cc25389d8b"
+  },
+  "3abd1ddd581f3c9df5452924872ef46c1bb1369921e8b8fa4a1b783b3580eb93": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Researchers use historical cloud patterns to improve solar forecasting",
+    "url": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
+    "editorial_key": "d07f815260b7d30831dc0e3d7216cda3654ac3dd17057e522ebac1a56166c9eb"
+  },
+  "fd7bcf480cb71108b2c6d6a881d097a6035465cf5d2f755423580a824ca5bd8f": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "November irradiance rises in northern Europe as storms cloud the south",
+    "url": "https://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/",
+    "editorial_key": "38ba64e7207383464c79b4b7639fab2d7b1a1db94e7a8c81852a96a7e9500bcc"
+  },
+  "34cf503ec957225c7916ad9e3c927340fcb893868bf5c8b14b9c93974afb944f": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president",
+    "url": "https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president/",
+    "editorial_key": "cc488a559d684e59b049f2d4f7695a35c414475b96c71311f91260b825d3206c"
+  },
+  "589bc23e6fa0c050b09230170bbdf588632c177c6845561a1323b092eef51256": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "‘Multi-day’ energy storage startup Noon Energy deploys first commercial-scale ESS in California pilot",
+    "url": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
+    "editorial_key": "0a8beb666b2b5da3cfbe4fb88b55bc2bf658bbb0a4854abe0de5e41dd184d944"
+  },
+  "712aa1cfc07d33fe6f4f33af4411b98542114c9d501a45f1fa3574aeadf11efd": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
+    "url": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
+    "editorial_key": "278e3f875b28b6c19b8cbe41145f8f4ea3cfdd7629357cf13ffafcd509c1f9e6"
+  },
+  "af646f984aa4b057fd5cda125843a6e34c747d93986c09a40aae169ea8a68c59": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
+    "url": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
+    "editorial_key": "62d607a27177e98b4954947d2e630b4a0893cc3953136f23cccdc2c351735be0"
+  },
+  "f51d08930b1a068d228dfb86d2fa5cc9d3ee31440e3406668eef2be0588605a7": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+    "url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
+    "editorial_key": "d124117b7007ca33a47927f1446353b9e5429bac3573b217e3049f7135fbcfcf"
+  },
+  "7eb6f957123b9131e2f075fbccdc774e3afac63ddf7d0c0e119703a39fb7965c": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "US startup Group14 positions silicon carbon composite anodes for AI data centre stationary BESS applications",
+    "url": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
+    "editorial_key": "0a1fe3fab1041115460514a81de67a2b830ab60a95548be92352618c8782cc6d"
+  },
+  "3202f4a1097c3070816c85fdf37f4cb6a83349ed50ab4281e796386976c204e7": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
+    "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
+    "editorial_key": "9ae7a2dc1bb4a6fbdd0d91a87264a90ccec312cfb6a36bacf2ffa1e8998020a6"
+  },
+  "1c778759ba03d245e58181cd16c225aaf0c3da1100bfff9d391a23ec7308cd52": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
+    "url": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
+    "editorial_key": "914e6a9888003f0f2f57346d72f5b585a76617b1a35a4a5b1f57cbd51e7b6ddc"
+  },
+  "29314634ddf5d700f1af3585daacf81eb8649177fe2b354fa62d6557c938e6ba": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "VIDEO: Choosing and negotiating with your BESS optimiser",
+    "url": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
+    "editorial_key": "02a8a9999f92aa1ca73764c0f98ec0c0ff5be8a5ace43611ac5c90de90114f2f"
+  },
+  "f49f32ab999e3909d89cccdaa07fc005fbf65a5fe2e04ea407b5600d0c997f84": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Las importaciones de crudo a España caen un 6,4% en octubre, con Estados Unidos como principal suministrador",
+    "url": "https://elperiodicodelaenergia.com/las-importaciones-de-crudo-a-espana-caen-un-6-4-en-octubre-con-estados-unidos-como-principal-suministrador/",
+    "editorial_key": "559634686a76501585a159b617f10c4262f21648e7411e8c0fca18e871f45170"
+  },
+  "bd5bed3cdb818b9576f5d86f36651df81e5b6d2f8cbee06b8b897632f4957193": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "RIC Energy y Airbus avanzan en el desarrollo de una planta de e-SAF en León",
+    "url": "https://elperiodicodelaenergia.com/ric-energy-y-airbus-avanzan-en-el-desarrollo-de-una-planta-de-e-saf-en-leon/",
+    "editorial_key": "6b714fb2db2dc626573365c8a753f00e521689f182b2d76f1f065d9d8466b2ce"
+  },
+  "91d4adee9d5651d49f95276d1f5ab6e980ec107cb76a09f2bcf397a5fc01cc48": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "El Gobierno pone en liza 560 MW de red liberados por la demanda para nuevos proyectos prioritarios",
+    "url": "https://elperiodicodelaenergia.com/el-gobierno-pone-en-liza-560-mw-de-red-liberados-por-la-demanda-para-nuevos-proyectos-prioritarios/",
+    "editorial_key": "20541502164c49b073c3d602e3528c285873eb6037e1ea29bf279916315f0004"
+  },
+  "2a9d841fcdae4661cd9e42ef852b5f4fc7362c6a211eee9ea779d49feb428a56": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Zelestra wins 100MW German wind award",
+    "url": "https://www.renews.biz/onshore-wind/zelestra-wins-100mw-german-wind-award/",
+    "editorial_key": "847eda836dd05c4d8e5db709df58a85d24918583f10cd4b54524b0f9af668ab0"
+  },
+  "6d41f5c22ba05038737ea3827ff9b9346733e5081bccb13ac0242118a81cc107": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "WindEurope issues warning over EU carbon border deal",
+    "url": "https://www.renews.biz/other-news/windeurope-regrets-eu-carbon-border-deal/",
+    "editorial_key": "90a8d54e96d3b07e899fca818ef8efda0034ccd00a2bf5a5bfc9024498cfb373"
+  },
+  "adddeb799f1a4dd6c7bd82d77cb94d27d33863f6d3a9b766843e7cdf35a56bd5": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Vestas bags 84MW New Zealand order",
+    "url": "https://www.renews.biz/onshore-wind/vestas-bags-84mw-new-zealand-order/",
+    "editorial_key": "ef8f49ff037dc70215f1177d028f0aaa53452de9529c1c1ef3e9a9fec19523be"
+  },
+  "84254178d59d61541c9209d518465b11071302b24852da7e92d720a628501873": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "UPDATED: Ofgem greenlights 16 ‘super-batteries’",
+    "url": "https://www.renews.biz/other-news/energy-storage/ofgem-greenlights-five-super-batteries/",
+    "editorial_key": "623e090e6f451fd418c5401c77da7f199acc29182f6583e590f146fda588cbf8"
+  },
+  "69abec9219991200a8009e35c7d2936dfb85ed3f9f66df09fe3051bdca230b20": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "US offshore trade group praises permitting law",
+    "url": "https://www.renews.biz/offshore-wind/us-offshore-trade-group-praises-permitting-law/",
+    "editorial_key": "c3fb5e96d0615aee187ca24dcd50c58bb4cb5bdab59596be8be8a3a1a755165a"
+  },
+  "b6d404666a20ed338840c882fe87a859abd3b4a8eb466734e8e06362b235e1c1": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "ContourGlobal advances European solar and storage projects",
+    "url": "https://www.renews.biz/solar/contourglobal-advances-european-solar-and-storage-projects/",
+    "editorial_key": "84f41fc538f7517bfc35d687a613ec32f108e0165d30934df73f680a0ed44a25"
+  },
+  "2ea0e21d28c4ea51077461c51508993d7d22c366bb2c9f51875e7ca9e97e0803": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Island Green Power secures £476m solar financing",
+    "url": "https://www.renews.biz/solar/island-green-power-secures-476m-solar-financing/",
+    "editorial_key": "ef0924caafd308c991523f88e03a42dd4fcf7675de8ec8efd49c3ffb30305621"
+  },
+  "df31189c2e757691515572f17f68c12a0d8f6db7570152f456f199a1d47599ba": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Scotland approves 3.6GW Ossian floating wind farm",
+    "url": "https://www.renews.biz/offshore-wind/scotland-approves-3-6gw-ossian-floating-wind-farm/",
+    "editorial_key": "236e7edcf7986b703bac8464cd1736ceefa8d72ed4bae27568d9fe22e0c90783"
+  },
+  "af401a2abb6d2492ec48ef00f2da712169a8051910afef55c8204e8df050959d": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Vestas installs V182 prototype nacelle at Østerild",
+    "url": "https://www.renews.biz/onshore-wind/vestas-installs-v182-prototype-nacelle-at-osterild/",
+    "editorial_key": "49fadc0049f68d75bf1efb6e1206ed4ada1f8e92cf127c278a5fa5af7220243a"
+  },
+  "e04d14bede43cdef596c55767d3beb21d919b27abb4bc83c9dba66a3cb3cf216": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Goldwind secures 56MW Philippine turbine deal",
+    "url": "https://www.renews.biz/onshore-wind/goldwind-secures-56mw-philippine-turbine-deal/",
+    "editorial_key": "a35de4f2026e58d4b85dc8e9302e269703c91c62c145442dd9424945ffefda0a"
+  },
+  "8eb6b4aec221ab8636127310daea7952a4aeacc2e0ea05f56e0b71799535c2f6": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Zelestra secures $754m for Texas solar projects",
+    "url": "https://www.renews.biz/solar/zelestra-secures-754m-for-texas-solar-projects/",
+    "editorial_key": "039396469c1121bc44549a61bc582fc9214b77bc4a4052a99c1e6dd554db79e3"
+  },
+  "186d3bf0a2ad2235dddf00ae64b99745ad48d9be609bae579a57aeb00b4563fe": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Vattenfall, CIP reach financial close on 1GW Zeevonk",
+    "url": "https://www.renews.biz/offshore-wind/vattenfall-and-cip-greenlight-zeevonk/",
+    "editorial_key": "dc6d92da9e5668ad1072ad9c4d9b224146e0d61509741f79f424d525c17437d8"
+  },
+  "c3ebd16ca226756635367ba5dddfcfdba3c34cf8da7a83c95783e6a3aadb223c": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Door opens for AR8 bidding",
+    "url": "https://www.renews.biz/other-news/door-opens-for-ar8-bidding/",
+    "editorial_key": "141ca27bc3319f19182a180435a8e39a8ebb5f1ec889d557e591e3d2f61eeb2a"
+  },
+  "d241acfbadb405ac93f179a7702c6e709b5b88e403b7a62092a610a3ce8e671b": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "European Energy secures Australian solar support",
+    "url": "https://www.renews.biz/solar/european-energy-secures-australian-solar-support/",
+    "editorial_key": "7ea56e4dc7cbecfaf1b3152599036fdaf78b49d4676ffbaf65269bfb1217c406"
+  },
+  "a73827146bba08b6514da43e1e5676d6192146c302034970e892d86a92f78171": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "RES submits Kinnelhead wind farm application",
+    "url": "https://www.renews.biz/onshore-wind/res-submits-kinnelhead-wind-farm-application/",
+    "editorial_key": "fdc94e7155fcc601c49befac675bd1d69d6c1ba4a71ff3e336747daa723e62ba"
+  },
+  "44d30e8a48a00f22cdf502478eafd4379cc8aa25f93821c1e1dbf5eb3856a613": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Australia selects 17 projects in Tender 9",
+    "url": "https://www.renews.biz/other-news/australia-selects-17-projects-in-tender-9/",
+    "editorial_key": "d256d47b32859ab583981d25069945653239116298cfc3887772c2e08fec51b1"
+  },
+  "303c012414b0572b12dad2bb632f2e770ccab57b376ae81c8b1d47a20f66b3fe": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Tilt acquires 285MW Lotus Creek wind farm",
+    "url": "https://www.renews.biz/onshore-wind/tilt-acquires-285mw-lotus-creek-wind-farm/",
+    "editorial_key": "6d6e3c4cbb1483bedac74681d7ea48b24d3a33a23812b5ce234aac5fd54bae38"
+  },
+  "f98b816fef4b134265cce88200da93d77d69aa4814e46983519bc55f37b6c822": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Dogger A transmission assets sale agreed",
+    "url": "https://www.renews.biz/offshore-wind/dogger-a-transmission-assets-sale-agreed/",
+    "editorial_key": "69ecf2b4d67b1db68fb6c83ee971d506728ae8721ab2ca5819a3674d213fb75f"
+  },
+  "7afb17cda1587a8ccfb5479736f460c2c62e67a4233c1482122e9eea2296c9f6": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Statkraft secures Vanguard East offshore PPA",
+    "url": "https://www.renews.biz/offshore-wind/starkraft-secures-vanguard-east-offshore-ppa/",
+    "editorial_key": "86be56463410824d58404c3baf0192c715bacf9143136e1553b0b83897fcb100"
+  },
+  "fc368d49e5f5f1956530e96891dd12dedbe6c2018be6e23b99a9e2a0529a1b34": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+    "url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+    "editorial_key": "5481659590076f880055e1d50e47ab8f3c92699e53259d1afa45a5c038dfbf58"
+  },
+  "c2a4ea7cd879ed556e1fa09985a84e22a0492f128704e94bb0da435f3f412361": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor",
+    "url": "https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/",
+    "editorial_key": "0bc6cad2b3a9d3f6f4359e34e09dd510126daf93c07339df7dd28d66c19383e6"
+  },
+  "abcd21bde36e2504486ae21cd37d4a6596ce7a5c086f8386765ec070bf760b3c": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+    "url": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+    "editorial_key": "cc5600f3b36ebaf6d79e42335f0efe6d8e25442ea1fbeb349c3cac7641b5f02c"
+  },
+  "75116efd0ddf894b34d772f59041963904bc067f3e4f60c09346f51b5343cc70": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+    "url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+    "editorial_key": "4d8e975b21ffa8034ade0c42e0d53cec98dfaafe3aac58e91828c01f308e461d"
+  },
+  "a96b01e021efd3c7ddc72b8ce798ad905fc0b37f8def236cdad0e233a1fbaa0f": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+    "url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+    "editorial_key": "fe26df1ce5f08de63841080800f05c8086304850c1426f3923d687542de56384"
+  },
+  "bf589740d08f7d10ce6edd3a6ad3685922a6df8e822dbe8dd2c1f60d9da47c1e": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Microsoft proposes data center campus in Aurora, Colorado",
+    "url": "https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/",
+    "editorial_key": "144fa806724f10d94bef095b269513ada5be3ecb9ef8da489f1c62cb9eec3cdd"
+  },
+  "b3aec21309c78597986703e2f0df21a14b5d80a3fab03e635a4be58b49d43b30": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Spain's Supreme Court accepts SpainDC's appeals against nation's new 'Data Center Decree'",
+    "url": "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+    "editorial_key": "d5ee5bc766e2322fad179cf4df7efe0277f2b6c943133843084a31155cf5a9c4"
+  },
+  "25552c8cff4d24cfb68954a6a57a058170395c712e56ff7a08f5cffaea2d1f9f": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+    "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+    "editorial_key": "2ed43fab04d169fd79209bd6c04566d01cbc9f6033123ce0570fa7f44bc6f5c5"
+  },
+  "91e7807da155f95ee5f8795abd47d71d5178b1fac593f3ae5349aaee3dc8d024": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+    "url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+    "editorial_key": "5f1ffe616ae9325bac274b8fb17b8d9c10c049c01f5c80ef7d0d8c4e0b932902"
+  },
+  "221935dc62f63fb17ca083097c5c41cc3690e56c2937952ff523f6a34f20b189": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Munters acquires chiller optimization software provider Exergenics",
+    "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+    "editorial_key": "dac572ba257e36b447a241d5c6bb3e3b1c5ce0bda9065e16db8620a8763baddc"
+  },
+  "4d3c4de6964f3b7fcd8dbd44af034566b2d9116364c7fbfe4e1aa1b22f538328": {
+    "seen_at": "2026-12-04T14:21:03.240720+00:00",
+    "title": "Sponsored: Cooling strategies for next-generation data centers",
+    "url": "https://www.datacenterdynamics.com/en/opinions/cooling-strategies-for-next-generation-data-centers-lessons-from-pulp-fiction-not-just-a-mcguffin-anymore-by-jerrod-sieverding-president-data-power-technology-group/",
+    "editorial_key": "e7603d40cfb8ce112b97dcd577f66629ebe2836fb0939c5e0ba12160aae38ebb"
   }
 }
