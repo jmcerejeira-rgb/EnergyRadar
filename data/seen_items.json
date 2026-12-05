@@ -1,16 +1,4 @@
 {
-  "88fe348d4cf986de79dda1bfb8f2c0a049402b7795e7678db271bafde2388302": {
-    "seen_at": "2026-09-06T10:17:56.803523+00:00",
-    "title": "The electrical power problem that will decide the AI race",
-    "url": "https://www.datacenterdynamics.com/en/opinions/the-electrical-power-problem-that-will-decide-the-ai-race/",
-    "editorial_key": "a8c3a7593be2cb896008b1a36171f4c538f630527a8037b2e4d520d4f31f181c"
-  },
-  "e60c97444bfe02b93c60577d8396667b8ce229b8d2762a3614cf0cd2119d7bee": {
-    "seen_at": "2026-09-06T10:17:56.803523+00:00",
-    "title": "The role of manufacturing in tomorrow’s data center buildouts",
-    "url": "https://www.datacenterdynamics.com/en/opinions/the-role-of-manufacturing-in-tomorrows-data-center-buildouts/",
-    "editorial_key": "cdd84277bae98bc1bb02e8c80fc5b6e2dbb55b96b332f0823e6516a81b3abdb1"
-  },
   "ffe9c0db6aac2bea413b6b54f8e01e118834000b23f9356bc40f5425eedffd1b": {
     "seen_at": "2026-09-07T11:38:08.105572+00:00",
     "title": "Europe’s PV waste could yield up to 63 GW of new solar capacity",
@@ -16990,5 +16978,107 @@
     "title": "Sponsored: Cooling strategies for next-generation data centers",
     "url": "https://www.datacenterdynamics.com/en/opinions/cooling-strategies-for-next-generation-data-centers-lessons-from-pulp-fiction-not-just-a-mcguffin-anymore-by-jerrod-sieverding-president-data-power-technology-group/",
     "editorial_key": "e7603d40cfb8ce112b97dcd577f66629ebe2836fb0939c5e0ba12160aae38ebb"
+  },
+  "4707fbc522ebc01ed6f07145114bd31bbbe73fe38064460c013934fb5eaf42bb": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "‘Standalone PV is pretty much dead in Germany’",
+    "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+    "editorial_key": "c4eb5d5490cfbfa013229a5f680bcf07d52803a90b8a4f91c9f1f0dee8164b40"
+  },
+  "da1665d43690ca3523f7c83cf05e6f69c1f3e022180cda6dd7393611214e52ab": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "‘We can prevent a solar Chernobyl’",
+    "url": "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/",
+    "editorial_key": "d1fc38b5b74f90a8e0572d5691a12bd7834a78bcbd9af5e85028f92c974afc8e"
+  },
+  "31d18cc4c863b4f79fde112037eaf02ddcf8348fdf62eabe7c9880aee247728d": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+    "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+    "editorial_key": "d82b8458f1865930684c6cb0b179a8d7b262d9b316107986283e479ee80be018"
+  },
+  "eebd0e8d1cd20dfd7635c7686e4bd6bf5bc8c637c88012c9dbc60de810897c57": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+    "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+    "editorial_key": "42f3e9076871ead380db6717ec29988d7fc9cd135e074d81a057de733c845cf3"
+  },
+  "b770b65942818e739469faeb09802ee368547c1e07377ec7859565804ecb5c1a": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Emerging solar markets are being built from the rooftop down",
+    "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down/",
+    "editorial_key": "057df8fa446f3ea7250149a5a79547d2a01a182b6f379ab447e2afd2cfe1db03"
+  },
+  "6af036ec182105840a1f646b76f3d72374a9c51caaa02684f106741e1a3e981c": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "New platform to predict prices and optimize BESS systems",
+    "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems/",
+    "editorial_key": "bdf561f82da16b4f9858677e011ad85c0715404e7b2405e2b093df3caed0079b"
+  },
+  "2f966f07a873172e21201698b02df1de027fad7a7ec3c03d302854b34c32679f": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
+    "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
+    "editorial_key": "09d5bf80ee57aa91707f75e26ba617fdb97e097000ddd0e843bf350324d77ab5"
+  },
+  "d1d94e8db1dfdf0f6a53387b0afe085f2ae6a81228807d7be4a6ac37c4ecc4f7": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Los cargadores ultrarrápidos crecen un 34,5%, aunque siguen siendo minoría en España",
+    "url": "https://elperiodicodelaenergia.com/los-cargadores-ultrarrapidos-crecen-un-34-5-aunque-siguen-siendo-minoria-en-espana/",
+    "editorial_key": "31557f5ef0d6fa43b3215fcb7ddc136b359811b76f78f0d1aca3e78a22f00c15"
+  },
+  "4be079e1c7c0c6e0caf1583597f3f499f75986454d38701d9072152eb3f7e4b4": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Bruselas destina 5.200 millones de ingresos de comercio de emisiones a inversiones limpias",
+    "url": "https://elperiodicodelaenergia.com/bruselas-destina-5-200-millones-de-ingresos-de-comercio-de-emisiones-a-inversiones-limpias/",
+    "editorial_key": "42b3d9643376b551ca4ce649cdf37968225291ba3ed7b0394ea7e2b1c3086c44"
+  },
+  "054e4b28decaaf9c6c8a05ad37d7ddcdabacd9a949017be7c640b9c0d4e49499": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+    "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+    "editorial_key": "cec66aaf4de33f79595c42c5fdbcdc2cb7051cf9718298feaf8f9693168b1122"
+  },
+  "0348324d62676fbf01c955af4b5fbce2a58055a89cb0d7f31c2695433190c8b1": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Sponsored: The progression of power",
+    "url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
+    "editorial_key": "ae4d106902df86c9a4d710c5e663391df50c83532eec27d4c72ce9b6da262df4"
+  },
+  "033db9935388c9567e671efd8ff8f2321de786b315f8076d8c299b73b9c857f7": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+    "url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+    "editorial_key": "8eb4a151d05c07058e95e6e025b095bcc769e105d9696844ee1607503b69b8b3"
+  },
+  "636128c903f687d25f37dd8c181044b4cee8b65bdb2c4e9f9494d5a0b14e8f59": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
+    "url": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
+    "editorial_key": "4f13e1f1964682f2aae3a44c8300f5b529028135c707ea61e3a83826eae68679"
+  },
+  "945e84ff7de2c7676c5db4fe3fa448722ce4956659d70bb706299063ef5c0739": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
+    "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
+    "editorial_key": "d1c16f184ec6d3a67af957d67a750d293577e5a1b16847d7767513c9264becff"
+  },
+  "556d87aa868d6b32583fc04c015a5f027d35cbe86b194d5c87fe63c7f305b2c9": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Microsoft and Adani Group partner on data center in Dholera, India",
+    "url": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/",
+    "editorial_key": "08fa29e502924e10e546c8e5ef97be3a65ca7c4ac7f863bbfcc4b0ba2ef8177c"
+  },
+  "3da30a2ed34d89a375c10d2bb6dc9826a810236713598dc0b4890a513d0855d0": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "Google acquires property for data center project in Rincon, Georgia",
+    "url": "https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia/",
+    "editorial_key": "758a57c2d2c789bd8ccb36b36a67c31c1943e6fe866db82db7e39a9b13364708"
+  },
+  "10472d5b6de81e84e8361918d4f992d4aa6e172ed8467f436ee2946736ddcfc7": {
+    "seen_at": "2026-12-05T15:13:58.427741+00:00",
+    "title": "AWS reduces data center development timeline to 12 months",
+    "url": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
+    "editorial_key": "d4f276a53d94c792ce2896816622db7144db5ba91026f8a44454a8b19586ba30"
   }
 }
